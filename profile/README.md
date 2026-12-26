@@ -20,4 +20,4 @@ We are just getting started. As pieces are ready to share, we will publish setup
 
 - Website: [ozigllm.ai](https://ozigllm.ai)
 - Email: [info@ozigllm.ai](mailto:info@ozigllm.ai)
-- Book a call: [30 minutes](https://calendly.com/samson-ozigllm/30min)
+- Book a call: [30 minutes](https://calendly.com/ozigllm/30min)
