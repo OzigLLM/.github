@@ -2,7 +2,7 @@
 
 **AI that runs where your data lives.**
 
-OzigLLM runs open AI models on servers you control, in your building or your country. We work with organisations whose data has to stay close, starting with banks and payment companies in Ghana.
+OzigLLM runs open AI models on servers you control, in your building or your country. We work with organisations whose data has to stay close.
 
 ## Where we are
 
